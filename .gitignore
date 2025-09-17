@@ -19,9 +19,14 @@ configs/
 project-files/
 snapshots/
 
-# Capturas de tráfico grandes (solo sube las necesarias)
+# Capturas de tráfico: ignorar por defecto...
 *.pcap
 *.pcapng
+
+# ...pero permitir las de la carpeta /capturas
+!capturas/
+!capturas/*.pcap
+!capturas/*.pcapng
 
 # Archivos de máquina virtual
 *.vbox
