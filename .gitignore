@@ -1,0 +1,31 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales y de backup
+*.tmp
+*.bak
+*.swp
+
+# Archivos de proyecto de GNS3
+*.gns3
+*.gns3project
+*.gns3a
+*.gns3config
+
+# Directorios generados por GNS3
+__pycache__/
+configs/
+project-files/
+snapshots/
+
+# Capturas de tráfico grandes (solo sube las necesarias)
+*.pcap
+*.pcapng
+
+# Archivos de máquina virtual
+*.vbox
+*.vbox-prev
+*.vdi
+*.vmdk
+*.log
