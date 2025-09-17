@@ -1,12 +1,7 @@
 # Direccionamiento IP y VLAN en una LAN
 
-Trabajo colaborativo de la asignatura **Redes de Computadores** (curso 2023-2024).  
+Trabajo de la asignatura **Redes de Computadores** (curso 2023-2024).  
 El objetivo fue recrear una topología de red en **GNS3**, configurar direccionamiento IPv4, asignar VLANs en switches y comprobar la conectividad con **Wireshark**.
-
-## Integrantes
-- Diego Domínguez  
-- Pablo Enrique Guntín  
-- Mario Valín López  
 
 ## Objetivos del proyecto
 - Configurar una topología de red en GNS3 con routers, switches y hosts.  
@@ -40,4 +35,4 @@ direccinamiento-IP-VLAN/
 - Capturas de Wireshark documentadas en los informes PDF.  
 
 ## Conclusiones
-El proyecto permitió reforzar los conocimientos de direccionamiento IP, configuración de VLANs y simulación de redes en GNS3. Además, sirvió como práctica de trabajo en equipo en un entorno técnico, resolviendo problemas de configuración y validando la conectividad de la red mediante pruebas reales.
+El proyecto permitió reforzar los conocimientos de direccionamiento IP, configuración de VLANs y simulación de redes en GNS3. 
